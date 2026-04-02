@@ -1,0 +1,12 @@
+{
+    "name": "Overkill Spaghetti Code Fix",
+    "description": "Fixes min_mission_xp in GUI",
+    "author": "Gemini & Leiria & Maciuus",
+    "version": "9000",
+    "hooks": [
+        {
+            "hook_id": "lib/managers/menu/crimenetcontractgui",
+            "script_path": "fix.lua"
+        }
+    ]
+}
